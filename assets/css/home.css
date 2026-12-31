@@ -93,7 +93,6 @@ h3 a {color:var(--ink)}
 @container (max-width:455px) {
   .teaching .school {display:block}
 }
-.credit {margin:3.1rem 0 0; font-size:.89rem}
 [lang=zh-CN] .zh {font-size:.91em}
 [lang=zh-CN] h2 .zh {font-size:.85em; font-weight:600}
 @media screen and (min-width:671px) and (min-height:710px) {
@@ -125,7 +124,6 @@ h3 a {color:var(--ink)}
   .links a {justify-content:center; min-width:44px}
   .links a::before {display:none}
   .venue {margin-right:.1rem}
-  .credit {margin-top:2rem}
 }
 @media screen and (max-width:560px) {
   .links {margin-top:.62rem; display:block}
@@ -134,6 +132,6 @@ h3 a {color:var(--ink)}
   .links .long-label {display:none}
 }
 @media print {
-  .language,.credit {display:none}
+  .language {display:none}
   article {break-inside:avoid}
 }
